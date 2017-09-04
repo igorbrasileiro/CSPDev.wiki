@@ -1,1 +1,1 @@
-
+Projeto para desenvolver um plugin, editor de [CSP](https://pt.wikipedia.org/wiki/CSP_(matemática)), para [Eclipse](https://www.eclipse.org/)!
